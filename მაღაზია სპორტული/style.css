@@ -1,0 +1,49 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'BPG Arial', sans-serif; background: #000; color: #fff; }
+.container { max-width: 1300px; margin: auto; padding: 0 20px; }
+
+header { background: #000; padding: 20px 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 5px 30px rgba(255,106,0,0.5); }
+header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.logo { display: flex; align-items: center; gap: 20px; }
+.logo img { width: 100px; height: 100px; border-radius: 20px; border: 5px solid #FF6A00; box-shadow: 0 0 40px rgba(255,106,0,0.8); transition: 0.4s; }
+.logo img:hover { transform: scale(1.15); }
+.logo h1 { font-family: 'BPG Banner Caps'; font-size: 40px; color: #FF6A00; text-shadow: 0 0 30px #FF6A00; }
+
+nav ul { display: flex; gap: 40px; list-style: none; flex-wrap: wrap; }
+nav a { color: #fff; text-decoration: none; font-size: 22px; padding: 12px 25px; border-radius: 20px; transition: 0.3s; }
+nav a:hover, nav a.active { background: #FF6A00; color: #000; }
+
+.hero { background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=2070&auto=format') center/cover no-repeat; height: 100vh; display: flex; align-items: center; text-align: center; margin-top: 140px; }
+.hero img { width: 400px; height: 400px; border-radius: 50%; border: 10px solid #FF6A00; box-shadow: 0 0 80px #FF6A00; margin-bottom: 40px; }
+.hero h2 { font-family: 'BPG Banner Caps'; font-size: 80px; color: #FF6A00; text-shadow: 0 0 40px #FF6A00; margin-bottom: 30px; }
+.hero p { font-size: 32px; margin-bottom: 50px; }
+.btn { background: #FF6A00; color: #000; padding: 25px 70px; font-size: 32px; text-decoration: none; border-radius: 70px; font-weight: bold; box-shadow: 0 0 50px #FF6A00; transition: 0.3s; }
+.btn:hover { background: white; transform: scale(1.1); }
+
+.products-section { padding: 120px 0; text-align: center; }
+.products-section h2 { font-family: 'BPG Banner Caps'; font-size: 60px; color: #FF6A00; margin-bottom: 80px; }
+.products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 50px; }
+.product { background: #111; border-radius: 30px; overflow: hidden; box-shadow: 0 15px 50px rgba(255,106,0,0.4); transition: 0.4s; text-align: center; }
+.product:hover { transform: translateY(-30px); box-shadow: 0 30px 70px rgba(255,106,0,0.7); }
+.product img { width: 100%; height: 400px; object-fit: cover; border-radius: 25px; margin-bottom: 20px; }
+.product h3 { font-size: 28px; margin: 20px 0; }
+.price { font-size: 40px; color: #FF6A00; font-weight: bold; margin: 20px 0; }
+.product select { width: 100%; padding: 15px; background: #222; color: #fff; border: 3px solid #FF6A00; border-radius: 15px; font-size: 20px; margin-bottom: 20px; }
+.product button { background: #FF6A00; color: #000; width: 100%; padding: 20px; font-size: 24px; border: none; border-radius: 60px; cursor: pointer; transition: 0.3s; }
+.product button:hover { background: white; transform: scale(1.05); }
+
+.cart-section { background: #111; padding: 100px 0; text-align: center; }
+.cart-section h2 { font-family: 'BPG Banner Caps'; font-size: 60px; color: #FF6A00; margin-bottom: 60px; }
+#cart-items p { background: #222; padding: 20px; border-radius: 15px; margin: 15px 0; font-size: 24px; display: flex; justify-content: space-between; align-items: center; }
+.total { font-size: 40px; color: #FF6A00; font-weight: bold; margin: 40px 0; }
+.order-btn { background: #FF6A00; color: #000; padding: 25px 70px; font-size: 32px; border: none; border-radius: 70px; cursor: pointer; transition: 0.3s; }
+.order-btn:hover { background: white; transform: scale(1.1); }
+
+footer { background: #000; padding: 50px 0; text-align: center; font-size: 20px; }
+footer .contact-info { font-size: 20px; color: #FF6A00; margin-top: 10px; }
+
+@media (max-width: 768px) {
+    .products-grid { grid-template-columns: 1fr; }
+    .hero img { width: 300px; height: 300px; }
+    .product img { height: 300px; }
+}

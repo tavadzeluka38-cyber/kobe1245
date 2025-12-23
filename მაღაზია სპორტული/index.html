@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BallZone GE - სპორტული მაღაზია</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BPG+Banner+Caps&family=BPG+Arial&display=swap">
+    <style>
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product img {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            background: white;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://content.sportslogos.net/logos/7/154/full/cincinnati_bengals_logo_primary_dark_2021_sportslogosnet-9521.png" alt="BallZone GE Logo">
+                <h1>BallZone GE</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">მთავარი</a></li>
+                    <li><a href="#products">პროდუქტები</a></li>
+                    <li><a href="#cart">კალათა (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <img src="https://content.sportslogos.net/logos/7/154/full/cincinnati_bengals_logo_primary_dark_2021_sportslogosnet-9521.png" alt="BallZone GE Logo">
+            <h2>BallZone GE</h2>
+            <p>კალათბურთი • ფეხბურთი • ფერბურთი</p>
+            <p>საუკეთესო ორიგინალური ინვენტარი საქართველოში – მიტანა უფასო საქართველოს მასშტაბით!</p>
+            <a href="#products" class="btn">იყიდე ახლა</a>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2></h2>
+            <div class="products-grid">
+                <!-- 1. LeBron -->
+                <div class="product">
+                    <img src="https://m.media-amazon.com/images/I/61uOxe4BVcL._AC_UY900_.jpg" alt="LeBron">
+                    <h3>კალათბურთის ფეხსაცმელი (LeBron)</h3>
+                    <p class="price">150 ₾</p>
+                    <select><option>37</option><option>38</option><option>39</option><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option><option>45</option></select>
+                    <button onclick="addToCart('LeBron', 150)">კალათაში</button>
+                </div>
+
+                <!-- 2. Kyrie -->
+                <div class="product">
+                    <img src="https://m.media-amazon.com/images/I/511RFV6rrtL._AC_UY900_.jpg" alt="Kyrie">
+                    <h3>კალათბურთის ფეხსაცმელი (Kyrie)</h3>
+                    <p class="price">170 ₾</p>
+                    <select><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option><option>45</option><option>46</option></select>
+                    <button onclick="addToCart('Kyrie', 170)">კალათაში</button>
+                </div>
+
+                <!-- 3. KD -->
+                <div class="product">
+                    <img src="https://www.sneakerfiles.com/wp-content/uploads/2024/04/penny-nike-kd-17-FJ9487-100.jpg" alt="KD">
+                    <h3>კალათბურთის ფეხსაცმელი (KD)</h3>
+                    <p class="price">45 ₾</p>
+                    <select><option>36</option><option>37</option><option>38</option><option>39</option><option>40</option></select>
+                    <button onclick="addToCart('KD', 45)">კალათაში</button>
+                </div>
+
+                <!-- 4. Predator Zidane -->
+                <div class="product">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSb5lmQ-jWJ94MuG8Mabc6nXQCqRPmO0eiUSD_Z_mRJGQE7603Jk58zd4RtLJYXQm4lFoegrSJRrqBiRXN1SNjK5KiuYobp_uFCREEkQCAKOcVrYafRqkH0lxnpEqAoX_WeArlfT7OrbWoE1O-d4Ye-6rxoUGNoMVkCwyctPMTtw3QT47u1w0VqYBr/s1600/adidas-predator-absolute-gold-remake-boots-2022-12.jpg" alt="Predator Zidane">
+                    <h3>ფეხბურთის ბუცები (Predator Zidane)</h3>
+                    <p class="price">380 ₾</p>
+                    <select><option>37</option><option>38</option><option>39</option><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option><option>45</option></select>
+                    <button onclick="addToCart('Predator Zidane', 380)">კალათაში</button>
+                </div>
+
+                <!-- 5. Asics -->
+                <div class="product">
+                    <img src="https://cdn11.bigcommerce.com/s-irb16l/images/stencil/1280x1280/products/2378/15934/1071A104_001_SB_FR_GLB__46224.1719518398.jpg?c=2" alt="Asics">
+                    <h3>ფერბურთის ფეხსაცმელი (Asics)</h3>
+                    <p class="price">430 ₾</p>
+                    <select><option>37</option><option>38</option><option>39</option><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option><option>45</option></select>
+                    <button onclick="addToCart('Asics', 430)">კალათაში</button>
+                </div>
+
+                <!-- 6. კალათბურთის კომპლექტი All-Star -->
+                <div class="product">
+                    <img src="https://media.istockphoto.com/id/1411778340/vector/basketball-uniform-mockup-template-design-for-basketball-club-basketball-jersey-basketball.jpg?s=612x612&w=0&k=20&c=BMDWyFffubiSYeNfMjpF1rCtWpA9GmYdxmJgye_v1k4=" alt="All-Star">
+                    <h3>კალათბურთის კომპლექტი (All-Star)</h3>
+                    <p class="price">280 ₾</p>
+                    <select><option>S</option><option>M</option><option>L</option><option>XL</option></select>
+                    <button onclick="addToCart('All-Star', 280)">კალათაში</button>
+                </div>
+
+                <!-- 7. ფეხბურთის კომპლექტი -->
+                <div class="product">
+                    <img src="https://media.istockphoto.com/id/960847378/vector/soccer-jersey-template-red-and-black-layout-sport-t-shirt-design.jpg?s=612x612&w=0&k=20&c=06EHMZBLRR__GONbMnHY7oQtFv4opi058HIA_K7YIiQ=" alt="ფეხბურთის კომპლექტი">
+                    <h3>ფეხბურთის კომპლექტი</h3>
+                    <p class="price">180 ₾</p>
+                    <select><option>S</option><option>M</option><option>L</option><option>XL</option></select>
+                    <button onclick="addToCart('ფეხბურთის კომპლექტი', 180)">კალათაში</button>
+                </div>
+
+                <!-- 8. ფერბურთის კომპლექტი -->
+                <div class="product">
+                    <img src="https://media.istockphoto.com/id/1015534008/vector/specification-volleyball-jersey-isolated-on-white-background-sport-t-shirt-round-neck-and.jpg?s=170667a&w=0&k=20&c=XS-xxL3UGP4PLaeuTHsV3PDG9EMkfB2-sewpH-VqMcw=" alt="ფერბურთის კომპლექტი">
+                    <h3>ფერბურთის კომპლექტი</h3>
+                    <p class="price">220 ₾</p>
+                    <select><option>S</option><option>M</option><option>L</option><option>XL</option></select>
+                    <button onclick="addToCart('ფერბურთის კომპლექტი', 220)">კალათაში</button>
+                </div>
+
+                <!-- 9. კომპრესიული ლეგინსები -->
+                <div class="product">
+                    <img src="https://media.istockphoto.com/id/1396806538/photo/black-womens-leggings-mockup-3d-rendering-isolated-on-background-front-back-side-view.jpg?s=612x612&w=is&k=20&c=sDepvEPxws5C22f_blHB-wX7z1x04_4TsTQheEh85kU=" alt="ლეგინსები">
+                    <h3>კომპრესიული ლეგინსები</h3>
+                    <p class="price">200 ₾</p>
+                    <select><option>S</option><option>M</option><option>L</option><option>XL</option></select>
+                    <button onclick="addToCart('ლეგინსები', 200)">კალათაში</button>
+                </div>
+
+                <!-- 10. ჩანთა Nike Elite Hoops -->
+                <div class="product">
+                    <img src="https://cdn.shopify.com/s/files/1/0603/3031/1875/products/3_f3ce0621-69cc-4ccd-a99a-32b366635c65.jpg?v=1694009700" alt="Nike Elite Hoops">
+                    <h3>სპორტული ჩანთა (Nike Elite Hoops)</h3>
+                    <p class="price">220 ₾</p>
+                    <button onclick="addToCart('ჩანთა Nike Elite Hoops', 220)">კალათაში</button>
+                </div>
+
+                <!-- 11. ჩანთა Adidas -->
+                <div class="product">
+                    <img src="https://cdn.shopify.com/s/files/1/0603/3031/1875/products/1_52e506a0-5de4-476e-90bc-7063c02081f9.jpg?v=1694134458" alt="Adidas ჩანთა">
+                    <h3>სპორტული ჩანთა (Adidas)</h3>
+                    <p class="price">180 ₾</p>
+                    <button onclick="addToCart('ჩანთა Adidas', 180)">კალათაში</button>
+                </div>
+
+                <!-- 12. Wilson NBA ბურთი -->
+                <div class="product">
+                    <img src="https://m.media-amazon.com/images/I/81IHBQlDobL._AC_UY900_.jpg" alt="Wilson NBA">
+                    <h3>კალათბურთის ბურთი (Wilson NBA)</h3>
+                    <p class="price">250 ₾</p>
+                    <button onclick="addToCart('Wilson NBA', 250)">კალათაში</button>
+                </div>
+
+                <!-- 13. Wilson AVP OPTX -->
+                <div class="product">
+                    <img src="https://content.syndigo.com/asset/d9bdfcfa-deab-4580-8d4a-28c5ab48f157/480.webp" alt="Wilson AVP OPTX">
+                    <h3>ფერბურთის ბურთი (Wilson AVP OPTX)</h3>
+                    <p class="price">200 ₾</p>
+                    <button onclick="addToCart('Wilson AVP OPTX', 200)">კალათაში</button>
+                </div>
+
+                <!-- 14. adidas UCL Pro -->
+                <div class="product">
+                    <img src="https://preview.thenewsmarket.com/Previews/ADID/StillAssets/1920x1080/675315.jpg" alt="adidas UCL Pro">
+                    <h3>ფეხბურთის ბურთი (adidas UCL Pro)</h3>
+                    <p class="price">350 ₾</p>
+                    <button onclick="addToCart('adidas UCL Pro', 350)">კალათაში</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cart" class="cart-section">
+        <div class="container">
+            <h2>შენი კალათა</h2>
+            <div id="cart-items"></div>
+            <p class="total">სულ: <span id="total-price">0 ₾</span></p>
+            <button class="order-btn" onclick="alert('შეკვეთა გაფორმდა! მალე დაგიკავშირდებით')">შეკვეთა</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 BallZone GE. ყველა უფლება დაცულია.</p>
+            <p class="contact-info">ტელ: +995 555 12 34 56 | info@ballzone.ge</p>
+        </div>
+    </footer>
+
+    <script>
+        let cart = [];
+        let total = 0;
+
+        function addToCart(name, price) {
+            cart.push({name, price});
+            total += price;
+            document.getElementById('cart-count').innerText = cart.length;
+            document.getElementById('total-price').innerText = total + ' ₾';
+            updateCart();
+            alert(name + ' დაემატა კალათაში!');
+        }
+
+        function updateCart() {
+            const cartItems = document.getElementById('cart-items');
+            cartItems.innerHTML = '';
+            cart.forEach((item, index) => {
+                const div = document.createElement('div');
+                div.className = 'cart-item';
+                div.innerHTML = `
+                    <p>${item.name} - ${item.price} ₾</p>
+                    <button onclick="removeFromCart(${index})">წაშლა</button>
+                `;
+                cartItems.appendChild(div);
+            });
+        }
+
+        function removeFromCart(index) {
+            total -= cart[index].price;
+            cart.splice(index, 1);
+            document.getElementById('cart-count').innerText = cart.length;
+            document.getElementById('total-price').innerText = total + ' ₾';
+            updateCart();
+        }
+    </script>
+</body>
+</html>
